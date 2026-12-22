@@ -1,56 +1,44 @@
-# 🍁 Hey, I'm Oliveeer (aka vl4dlm4o)!
 
-<p align="center">
-  *Just a silly developer doing silly things.*
+![Header](https://capsule-render.vercel.app/api?type=waving&color=0:6B3E35,50:A65D45,100:D69A69&height=150&section=header&text=Oliveeer&fontSize=48&fontColor=F8EBDD&fontAlignY=42)
 
-  🧡 Vibe coding • AI • Games • Random ideas
-</p>
+# vl4dlm4o · just doing my own thing.
 
-![Status](https://img.shields.io/badge/status-probably_coding-ffb347?style=for-the-badge)
-![Mood](https://img.shields.io/badge/mood-silly-ffcc66?style=for-the-badge)
-![Brain](https://img.shields.io/badge/brain-404_not_found-ff9933?style=for-the-badge)
+*Creating things, breaking things, figuring things out.*
 
 ---
 
-## 🌻 About me
+### 🍂 About me
 
-- 🍂 Just a silly person on the internet.
-- 🤖 I use AI to build random things.
-- 💻 Professional vibe coder (nah).
-- 🎮 I enjoy games, coding, drawing, and random experiments.
-- 🧡 I have no idea what I'm doing, but it works sometimes.
+Hey! I'm **Oliveeer** (`vl4dlm4o`).
 
-## 🛠️ Things I mess around with
+I do whatever I feel like doing. I enjoy coding/vibecoding, experimenting with ideas and occasionally turning random thoughts into actual projects.
 
-![Python](https://skillicons.dev/icons?i=python)
-![JavaScript](https://skillicons.dev/icons?i=js)
-![TypeScript](https://skillicons.dev/icons?i=ts)
-![HTML](https://skillicons.dev/icons?i=html)
-![CSS](https://skillicons.dev/icons?i=css)
-![React](https://skillicons.dev/icons?i=react)
-![Next.js](https://skillicons.dev/icons?i=nextjs)
-![Git](https://skillicons.dev/icons?i=git)
-![VS Code](https://skillicons.dev/icons?i=vscode)
+No big plans, no strict roadmap. Just having fun with what I create.
 
-## 🎮 My little chaos
+### 🌿 What I'm up to
 
-| 🍊 Project category | Description |
-|---|---|
-| Random Experiments | Random stuff I decided to build |
-| 🤖 AI & Vibe Coding | AI-assisted creations |
-| 🎮 Fun Projects | Things made just for fun |
+- 🖥️ Messing around with code and creative ideas.
+- 🧪 Experimenting with different technologies.
+- 🍁 Building things whenever inspiration strikes.
 
-## 🌙 Current status
+### 🧡 Tech & tools
 
-```text
-Drinks Cola       [██████████] 100%
-Vibe coding         [████████░░] 80%
-Knowing what I do   [██░░░░░░░░] 20%
-Touching grass      [░░░░░░░░░░] 0%
-```
+I don't really stick to one particular stack.
+
+I like trying different technologies and finding new ways to bring ideas to life. No need to put everything into a box.
+
+### 🌰 Selected project
+
+[![portfolio-site](https://github-readme-stats.vercel.app/api/pin/?username=vl4dlm4o&repo=portfolio-site&theme=gruvbox&hide_border=true&bg_color=282828&title_color=D7996A&icon_color=CC8B65&text_color=EBDBB2)](https://github.com/vl4dlm4o/portfolio-site)
+
+### 📊 GitHub stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=vl4dlm4o&show_icons=true&hide_border=true&theme=gruvbox&bg_color=282828&title_color=D7996A&icon_color=CC8B65&text_color=EBDBB2)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=vl4dlm4o&layout=compact&hide_border=true&theme=gruvbox&bg_color=282828&title_color=D7996A&text_color=EBDBB2)
 
 ---
 
-🍊 **Thanks for visiting!** 🧡
+*I do what I want, and sometimes it compiles.*
 
-*Don't take life too seriously :3*
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:D69A69,50:A65D45,100:6B3E35&height=90&section=footer)
