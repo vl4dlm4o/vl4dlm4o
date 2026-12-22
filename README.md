@@ -1,7 +1,7 @@
 
 ![Header](https://capsule-render.vercel.app/api?type=waving&color=0:6B3E35,50:A65D45,100:D69A69&height=100&section=header&text=Oliveeer&fontSize=38&fontColor=F8EBDD&fontAlignY=45)
 
-# vl4dlm4o · just doing my own thing.
+# Oliveeer (aka vl4dlm4o) · just doing my own thing.
 
 *Creating things, breaking things, figuring things out.*
 
