@@ -17,7 +17,7 @@ No strict plans, no particular stack. Just creating.
 
 ### 🌰 Project
 
-[**portfolio-site**](https://github.com/vl4dlm4o/portfolio-site) — a little smth I've built.
+[**opcydu**](https://github.com/opcydu/opcydu) — a little smth I've built with my friend.
 
 ### 📊 Stats
 
